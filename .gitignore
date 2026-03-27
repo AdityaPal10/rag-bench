@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+.coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# datasets — pulled at runtime; don't commit
+data/fiqa/
+data/msmarco/
+data/*.parquet
+data/*.jsonl
+
+# bench outputs
+runs/
+results/*.csv
+results/*.json
+
+# postgres data
+pgdata/
+
+.DS_Store
+.vscode/
+.idea/
